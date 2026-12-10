@@ -12,17 +12,17 @@ public final class BerlinDayTheme: CommonTheme, @unchecked Sendable {
     public final class Colors: ThemeColorsProtocol, @unchecked Sendable {
         // MARK: Foreground
 
-        public let fgError = UIColor(rgbHex: 0xD9363E)
-        public let fgLinkHover = UIColor(rgbHex: 0x4D8DFF)
-        public let fgLink = UIColor(rgbHex: 0x2F6FEA)
+        public let fgError = UIColor(rgbHex: 0xB4232F)
+        public let fgLinkHover = UIColor(rgbHex: 0x21489D)
+        public let fgLink = UIColor(rgbHex: 0x2459C5)
         public let fgTertiary = UIColor(rgbHex: 0x8C8F98)
         public let fgSecondary = UIColor(rgbHex: 0x585B62)
-        public let fgWarning = UIColor(rgbHex: 0xD17F00)
-        public let fgSuccess = UIColor(rgbHex: 0x16A34A)
+        public let fgWarning = UIColor(rgbHex: 0x7F4A00)
+        public let fgSuccess = UIColor(rgbHex: 0x12803C)
         public let fgPrimary = UIColor(rgbHex: 0x0B0C0F)
         public let fgPrimaryInverted = UIColor(rgbHex: 0xF4F4F5)
         public let fgSecondaryInverted = UIColor(rgbHex: 0x8C8F98)
-        public let fgTertiaryInverted = UIColor(rgbHex: 0x585B62)
+        public let fgTertiaryInverted = UIColor(rgbHex: 0x6F727A)
         public let fgStaticWhite = UIColor(rgbHex: 0xFFFFFF)
         public let fgSecondaryHover = UIColor(rgbHex: 0x0B0C0F)
         public let fgSecondaryInvertedHover = UIColor(rgbHex: 0xDADADA)
@@ -55,7 +55,7 @@ public final class BerlinDayTheme: CommonTheme, @unchecked Sendable {
 
         // MARK: Background — accent
 
-        public let bgAccent = UIColor(rgbHex: 0x4D8DFF)
+        public let bgAccent = UIColor(rgbHex: 0x2F6FEA)
 
         // MARK: Background — action
 
@@ -86,9 +86,9 @@ public final class BerlinDayTheme: CommonTheme, @unchecked Sendable {
 
         public let strokePrimary = UIColor(rgbHex: 0xDADBE0)
         public let strokeError = UIColor(rgbHex: 0xD9363E)
-        public let strokeWarning = UIColor(rgbHex: 0xF59E0B)
-        public let strokeSuccess = UIColor(rgbHex: 0x22C55E)
-        public let strokeTertiary = UIColor(rgbHex: 0xA9ABB3)
+        public let strokeWarning = UIColor(rgbHex: 0xA86300)
+        public let strokeSuccess = UIColor(rgbHex: 0x12803C)
+        public let strokeTertiary = UIColor(rgbHex: 0x8C8F98)
         public let strokePrimaryInverted = UIColor(rgbHex: 0x2C2E34)
         public let strokeSecondary = UIColor(rgbHex: 0xDADBE0)
         public let strokeCutout = UIColor(rgbHex: 0xFFFFFF)
@@ -107,7 +107,7 @@ public final class BerlinDayTheme: CommonTheme, @unchecked Sendable {
 
         public let avatarBgAmethyst = UIColor(rgbHex: 0x7C3AED)
         public let avatarBgOpal = UIColor(rgbHex: 0x1E1B4B)
-        public let avatarBgTurquoise = UIColor(rgbHex: 0x0891B2)
+        public let avatarBgTurquoise = UIColor(rgbHex: 0x0E7490)
         public let avatarBgOnyx = UIColor(rgbHex: 0x1E293B)
         public let avatarBgPearl = UIColor(rgbHex: 0x262626)
         public let avatarBgEmerald = UIColor(rgbHex: 0x064E3B)
@@ -124,7 +124,7 @@ public final class BerlinDayTheme: CommonTheme, @unchecked Sendable {
         public let avatarFgOnyx = UIColor(rgbHex: 0xE5E7EB)
         public let avatarFgPearl = UIColor(rgbHex: 0xF5F5F5)
         public let avatarFgEmerald = UIColor(rgbHex: 0xD1FAE5)
-        public let avatarFgTopaz = UIColor(rgbHex: 0xFFEDD5)
+        public let avatarFgTopaz = UIColor(rgbHex: 0xFFF7ED)
         public let avatarFgRuby = UIColor(rgbHex: 0xFFE4E6)
         public let avatarFgSapphire = UIColor(rgbHex: 0xDBEAFE)
         public let avatarFgGarnet = UIColor(rgbHex: 0xFEE2E2)
